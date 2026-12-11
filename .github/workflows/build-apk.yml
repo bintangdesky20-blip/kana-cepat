@@ -16,6 +16,7 @@ jobs:
           java-version: 17
       - run: npm install
       - run: npx cap add android
+      - run: npx -y @capacitor/assets generate --android --iconBackgroundColor '#BC002D' --iconBackgroundColorDark '#BC002D' --splashBackgroundColor '#BC002D' --splashBackgroundColorDark '#BC002D'
       - run: npx cap sync android
       - run: chmod +x android/gradlew && cd android && ./gradlew assembleDebug
       - uses: actions/upload-artifact@v4
