@@ -1,0 +1,6 @@
+{
+  "appId": "com.kanacepat.app",
+  "appName": "Kana Cepat",
+  "webDir": "www",
+  "android": { "backgroundColor": "#BC002D" }
+}
